@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Details - Roomance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="booking-system.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="logger.js"></script>
+    <script src="image-utils.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><span>Roomance</span></a>
+            </div>
+            <div class="search-bar">
+                <button class="search-button-small">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">List Your Space</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </nav>
+            <div class="user-menu">
+                <button class="user-button">
+                    <i class="fas fa-bars"></i>
+                    <i class="fas fa-user-circle"></i>
+                </button>
+                <div class="dropdown-menu">
+                    <a href="#">Sign up</a>
+                    <a href="#">Log in</a>
+                    <hr>
+                    <a href="#">List your space</a>
+                    <a href="#">Help</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="property-detail-page">
+        <div class="container">
+            <!-- Property Title Section -->
+            <section class="property-title">
+                <h1 id="property-name">Modern Downtown Loft</h1>
+                <div class="property-meta">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span id="property-rating">4.9</span>
+                        <span class="reviews-count">(<span id="reviews-count">28</span> reviews)</span>
+                    </div>
+                    <div class="location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span id="property-location">New York, NY</span>
+                    </div>
+                    <div class="share-save">
+                        <button class="share-button">
+                            <i class="fas fa-share"></i>
+                            Share
+                        </button>
+                        <button class="save-button">
+                            <i class="far fa-heart"></i>
+                            Save
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Property Images Gallery -->
+            <section class="property-gallery">
+                <div class="gallery-grid">
+                    <div class="main-image">
+                        <img id="main-property-image" src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Property Main Image">
+                    </div>
+                    <div class="secondary-images">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Property Image 2">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Property Image 3">
+                        <img src="https://images.unsplash.com/photo-1560185007-c5ca9d2c0862?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Property Image 4">
+                        <img src="https://images.unsplash.com/photo-1560185008-a33f5c7b1844?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Property Image 5">
+                    </div>
+                </div>
+                <button class="view-all-photos">
+                    <i class="fas fa-th"></i>
+                    Show all photos
+                </button>
+            </section>
+
+            <div class="property-content">
+                <div class="property-info">
+                    <!-- Property Host Info -->
+                    <section class="host-info">
+                        <div class="host-details">
+                            <h2>Entire loft hosted by <span id="host-name">Alex</span></h2>
+                            <p id="property-capacity">Up to 12 guests · 2,000 sq ft</p>
+                        </div>
+                        <div class="host-avatar">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Host Avatar">
+                        </div>
+                    </section>
+
+                    <!-- Property Highlights -->
+                    <section class="property-highlights">
+                        <div class="highlight">
+                            <i class="fas fa-medal"></i>
+                            <div>
+                                <h3>Experienced host</h3>
+                                <p>Alex has hosted for over 5 years.</p>
+                            </div>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-map-pin"></i>
+                            <div>
+                                <h3>Great location</h3>
+                                <p>95% of recent guests gave the location a 5-star rating.</p>
+                            </div>
+                        </div>
+                        <div class="highlight">
+                            <i class="fas fa-key"></i>
+                            <div>
+                                <h3>Self check-in</h3>
+                                <p>Check yourself in with the keypad.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Property Description -->
+                    <section class="property-description">
+                        <h2>About this space</h2>
+                        <p id="property-description">
+                            This stunning downtown loft is perfect for events, photoshoots, or meetings. With floor-to-ceiling windows, exposed brick walls, and modern furnishings, this versatile space can accommodate up to 12 people comfortably.
+                            <br><br>
+                            The open floor plan features a main event area, a small kitchenette, and a separate meeting room. High-speed WiFi, a sound system, and a projector are included. The space is located in the heart of downtown, with easy access to public transportation, restaurants, and parking.
+                        </p>
+                        <button class="show-more">Show more</button>
+                    </section>
+
+                    <!-- Amenities -->
+                    <section class="property-amenities">
+                        <h2>What this place offers</h2>
+                        <div class="amenities-grid" id="amenities-grid">
+                            <!-- Amenities will be populated by JavaScript -->
+                        </div>
+                        <button class="show-all-amenities">Show all amenities</button>
+                    </section>
+
+                    <!-- Property Features -->
+                    <section class="property-features">
+                        <h2>Space details</h2>
+                        <div class="features-grid">
+                            <div class="feature">
+                                <i class="fas fa-users"></i>
+                                <div>
+                                    <h4>Capacity</h4>
+                                    <p id="property-capacity-detail">Up to 12 guests</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-expand-arrows-alt"></i>
+                                <div>
+                                    <h4>Space size</h4>
+                                    <p id="property-size">2,000 sq ft</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h4>Location type</h4>
+                                    <p id="property-type-detail">Event space</p>
+                                </div>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h4>Availability</h4>
+                                    <p>Flexible booking hours</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Availability Calendar -->
+                    <section class="availability">
+                        <h2>Availability</h2>
+                        <div class="calendar-container">
+                            <div class="calendar-placeholder">
+                                <p>Calendar will be displayed here</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Booking Card -->
+                <div class="booking-card">
+                    <div class="booking-card-content">
+                        <div class="booking-price">
+                            <span class="price">$<span id="property-price">150</span></span>
+                            <span class="period">per day</span>
+                        </div>
+                        <div class="booking-rating">
+                            <i class="fas fa-star"></i>
+                            <span id="booking-rating">4.9</span>
+                            <span class="booking-reviews">(<span id="booking-reviews-count">28</span> reviews)</span>
+                        </div>
+                        <form class="booking-form" action="#" method="post">
+                            <div class="booking-dates">
+                                <div class="date-input">
+                                    <label for="check-in">Date</label>
+                                    <input type="date" id="check-in" name="check-in" required>
+                                </div>
+                                <div class="duration">
+                                    <label for="duration">Duration</label>
+                                    <select id="duration" name="duration" required>
+                                        <option value="half">Half day (4h) - 50% rate</option>
+                                        <option value="full" selected>Full day (8h) - Standard rate</option>
+                                        <option value="multiple">Multiple days - Contact for pricing</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="booking-guests">
+                                <label for="guests">Number of guests</label>
+                                <select id="guests" name="guests" required>
+                                    <option value="1">1 guest</option>
+                                    <option value="2">2 guests</option>
+                                    <option value="3">3 guests</option>
+                                    <option value="4">4 guests</option>
+                                    <option value="5">5 guests</option>
+                                    <option value="6">6 guests</option>
+                                    <option value="7">7 guests</option>
+                                    <option value="8">8 guests</option>
+                                    <option value="9">9 guests</option>
+                                    <option value="10">10 guests</option>
+                                    <option value="11">11 guests</option>
+                                    <option value="12">12 guests</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="booking-button">Reserve</button>
+                            <div class="booking-total">
+                                <p>You won't be charged yet</p>
+                            </div>
+                        </form>
+                        <div class="pricing-breakdown">
+                            <div class="fee-line">
+                                <span>$<span id="base-price">150</span> x <span id="booking-days">1</span> day</span>
+                                <span>$<span id="subtotal">150</span></span>
+                            </div>
+                            <div class="fee-line">
+                                <span>Cleaning fee</span>
+                                <span>$<span id="cleaning-fee">50</span></span>
+                            </div>
+                            <div class="fee-line">
+                                <span>Service fee</span>
+                                <span>$<span id="service-fee">30</span></span>
+                            </div>
+                            <hr>
+                            <div class="fee-line total">
+                                <span><strong>Total before taxes</strong></span>
+                                <span><strong>$<span id="total-price">230</span></strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reviews Section -->
+            <section class="property-reviews">
+                <div class="reviews-header">
+                    <h2><i class="fas fa-star"></i> <span id="reviews-rating">4.9</span> · <span id="total-reviews-count">28</span> reviews</h2>
+                </div>
+                <div class="reviews-categories">
+                    <div class="review-category">
+                        <span>Cleanliness</span>
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 98%"></div>
+                        </div>
+                        <span>4.9</span>
+                    </div>
+                    <div class="review-category">
+                        <span>Accuracy</span>
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 96%"></div>
+                        </div>
+                        <span>4.8</span>
+                    </div>
+                    <div class="review-category">
+                        <span>Communication</span>
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 100%"></div>
+                        </div>
+                        <span>5.0</span>
+                    </div>
+                    <div class="review-category">
+                        <span>Location</span>
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 94%"></div>
+                        </div>
+                        <span>4.7</span>
+                    </div>
+                    <div class="review-category">
+                        <span>Value</span>
+                        <div class="rating-bar">
+                            <div class="rating-fill" style="width: 92%"></div>
+                        </div>
+                        <span>4.6</span>
+                    </div>
+                </div>
+                <div class="reviews-grid">
+                    <div class="review">
+                        <div class="reviewer">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Reviewer">
+                            <div>
+                                <h4>Sarah</h4>
+                                <p>June 2023</p>
+                            </div>
+                        </div>
+                        <p>Amazing space for our company retreat! The projector and sound system worked perfectly for our presentations. Highly recommend!</p>
+                    </div>
+                    <div class="review">
+                        <div class="reviewer">
+                            <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Reviewer">
+                            <div>
+                                <h4>Michael</h4>
+                                <p>May 2023</p>
+                            </div>
+                        </div>
+                        <p>Perfect location for our product photoshoot. The natural lighting from the windows was exactly what we needed. Alex was very accommodating.</p>
+                    </div>
+                    <div class="review">
+                        <div class="reviewer">
+                            <img src="https://randomuser.me/api/portraits/women/29.jpg" alt="Reviewer">
+                            <div>
+                                <h4>Jessica</h4>
+                                <p>April 2023</p>
+                            </div>
+                        </div>
+                        <p>We hosted a workshop here and it was fantastic. The space is even better than the photos. Very clean and well-maintained.</p>
+                    </div>
+                    <div class="review">
+                        <div class="reviewer">
+                            <img src="https://randomuser.me/api/portraits/men/42.jpg" alt="Reviewer">
+                            <div>
+                                <h4>David</h4>
+                                <p>March 2023</p>
+                            </div>
+                        </div>
+                        <p>Great downtown location with easy access to restaurants. We used the space for a client meeting and it made a great impression.</p>
+                    </div>
+                </div>
+                <button class="show-all-reviews">Show all 28 reviews</button>
+            </section>
+
+            <!-- Location Section -->
+            <section class="property-location">
+                <h2>Location</h2>
+                <div class="map-container">
+                    <img src="https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&h=400&q=80" alt="Downtown New York Location Map" class="location-map">
+                </div>
+                <div class="location-details">
+                    <h3>New York, NY</h3>
+                    <p>Located in the heart of downtown, this space is within walking distance to public transportation, restaurants, and shops. The neighborhood is vibrant and safe, with plenty of parking options nearby.</p>
+                </div>
+            </section>
+
+            <!-- Host Section -->
+            <section class="host-section">
+                <div class="host-profile">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Host Avatar">
+                    <div class="host-info-detailed">
+                        <h2>Hosted by Alex</h2>
+                        <p>Joined in January 2018</p>
+                        <div class="host-stats">
+                            <div><i class="fas fa-star"></i> 245 Reviews</div>
+                            <div><i class="fas fa-shield-alt"></i> Identity verified</div>
+                            <div><i class="fas fa-award"></i> Superhost</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="host-description">
+                    <p>Hi, I'm Alex! I've been hosting on Roomance for over 5 years and love helping people find the perfect space for their events and meetings. I'm always available to answer questions and make sure your experience is perfect.</p>
+                    <div class="host-response">
+                        <div><strong>Response rate:</strong> 100%</div>
+                        <div><strong>Response time:</strong> within an hour</div>
+                    </div>
+                    <button class="contact-host">Contact host</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Roomance</h3>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Policies</a></li>
+                        <li><a href="#">Help</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Discover</h3>
+                    <ul>
+                        <li><a href="#">Trust & Safety</a></li>
+                        <li><a href="#">Travel Credit</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                        <li><a href="#">Roomance Magazine</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Hosting</h3>
+                    <ul>
+                        <li><a href="#">Why Host</a></li>
+                        <li><a href="#">Hospitality</a></li>
+                        <li><a href="#">Responsible Hosting</a></li>
+                        <li><a href="#">Community Center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Cancellation options</a></li>
+                        <li><a href="#">Neighborhood Support</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Roomance, Inc. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="property-detail.js"></script>
+    <script src="booking-system.js"></script>
+</body>
+</html>

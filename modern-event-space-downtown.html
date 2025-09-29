@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Event Space in Downtown - Roomance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="booking-system.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous">
+    <script src="logger.js"></script>
+    <script src="image-utils.js"></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><span>Roomance</span></a>
+            </div>
+            <div class="search-bar">
+                <button class="search-button-small">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#">List Your Space</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </nav>
+            <div class="user-menu">
+                <button class="user-button">
+                    <i class="fas fa-bars"></i>
+                    <i class="fas fa-user-circle"></i>
+                </button>
+                <div class="dropdown-menu">
+                    <a href="#">Sign up</a>
+                    <a href="#">Log in</a>
+                    <hr>
+                    <a href="#">List your space</a>
+                    <a href="#">Help</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="property-detail-page">
+        <div class="container">
+            <!-- Property Title Section -->
+            <section class="property-title">
+                <h1>Modern Event Space in Downtown</h1>
+                <div class="property-meta">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <span>4.9</span>
+                        <span class="reviews-count">(124 reviews)</span>
+                    </div>
+                    <div class="location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Downtown, New York</span>
+                    </div>
+                    <div class="share-save">
+                        <button class="share-button">
+                            <i class="fas fa-share"></i>
+                            Share
+                        </button>
+                        <button class="save-button">
+                            <i class="far fa-heart"></i>
+                            Save
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Property Images Gallery -->
+            <section class="property-gallery">
+                <div class="gallery-grid">
+                    <div class="main-image">
+                        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80" alt="Modern Event Space Main View">
+                    </div>
+                    <div class="secondary-images">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Event Space Interior">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Event Space Setup">
+                        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Event Space Lighting">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Event Space Bar Area">
+                    </div>
+                </div>
+                <button class="view-all-photos">
+                    <i class="fas fa-th"></i>
+                    View all photos
+                </button>
+            </section>
+
+            <div class="property-content">
+                <div class="property-info">
+                    <!-- Property Host Info -->
+                    <section class="host-info">
+                        <div class="host-details">
+                            <h2>Entire event space hosted by <span>Marcus</span></h2>
+                            <p>Up to 100 guests · 3,500 sq ft · Downtown Manhattan</p>
+                        </div>
+                        <div class="host-avatar">
+                            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Host Avatar">
+                        </div>
+                    </section>
+
+                    <!-- Capacity & Configuration -->
+                    <section class="capacity-configuration">
+                        <h3>Capacity & Configuration Options</h3>
+                        <div class="capacity-grid">
+                            <div class="capacity-option">
+                                <div class="capacity-icon">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <div class="capacity-details">
+                                    <h4>Theater Style</h4>
+                                    <p><strong>Up to 120 guests</strong></p>
+                                    <p>Perfect for presentations, lectures, and large meetings</p>
+                                </div>
+                            </div>
+                            <div class="capacity-option">
+                                <div class="capacity-icon">
+                                    <i class="fas fa-utensils"></i>
+                                </div>
+                                <div class="capacity-details">
+                                    <h4>Banquet Style</h4>
+                                    <p><strong>Up to 80 guests</strong></p>
+                                    <p>Ideal for dinners, galas, and formal events</p>
+                                </div>
+                            </div>
+                            <div class="capacity-option">
+                                <div class="capacity-icon">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <div class="capacity-details">
+                                    <h4>Reception Style</h4>
+                                    <p><strong>Up to 150 guests</strong></p>
+                                    <p>Great for networking events and cocktail parties</p>
+                                </div>
+                            </div>
+                            <div class="capacity-option">
+                                <div class="capacity-icon">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+                                <div class="capacity-details">
+                                    <h4>Conference Style</h4>
+                                    <p><strong>Up to 40 guests</strong></p>
+                                    <p>Perfect for board meetings and workshops</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Property Features -->
+                    <section class="property-features">
+                        <h3>Premium Amenities & Features</h3>
+                        <div class="features-grid">
+                            <div class="feature-item">
+                                <i class="fas fa-wifi"></i>
+                                <span>High-speed WiFi (1GB/s)</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-tv"></i>
+                                <span>75" 4K Display with Wireless Casting</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-microphone"></i>
+                                <span>Professional Audio System with Wireless Mics</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Smart LED Lighting with Scene Control</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-snowflake"></i>
+                                <span>Dual-Zone Climate Control</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-utensils"></i>
+                                <span>Full Catering Kitchen & Bar Setup</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-car"></i>
+                                <span>Complimentary Valet Parking (50 spaces)</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>24/7 Security & Concierge Service</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-camera"></i>
+                                <span>Professional Photography Setup Available</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-video"></i>
+                                <span>Live Streaming & Recording Equipment</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-coffee"></i>
+                                <span>Premium Coffee & Beverage Station</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-wheelchair"></i>
+                                <span>Full ADA Accessibility</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Property Description -->
+                    <section class="property-description">
+                        <h2>About this space</h2>
+                        <p>Welcome to Manhattan's premier modern event space, perfectly situated in the heart of Downtown. This stunning 3,500 square foot venue combines contemporary design with state-of-the-art technology to create an unforgettable experience for your special event.</p>
+                        
+                        <p>The space features soaring 20-foot ceilings, floor-to-ceiling windows offering breathtaking city views, and a sophisticated neutral color palette that serves as the perfect backdrop for any occasion. Whether you're planning a corporate gala, wedding reception, product launch, or private celebration, our versatile layout can be customized to meet your specific needs.</p>
+                        
+                        <p>Our professional-grade sound system ensures crystal-clear audio throughout the space, while our customizable LED lighting system allows you to set the perfect ambiance for your event. The adjacent catering kitchen is fully equipped for on-site food preparation, and we maintain relationships with the city's top catering companies.</p>
+                        
+                        <p>Located just steps from major subway lines and with complimentary valet parking, your guests will have easy access to this exceptional venue. Our dedicated event coordinator will work with you from planning to execution to ensure every detail is perfect.</p>
+                        
+                        <p><strong>Space Highlights:</strong></p>
+                        <ul>
+                            <li>3,500 sq ft of flexible event space</li>
+                            <li>20-foot ceilings with exposed architectural details</li>
+                            <li>Natural light from three sides with blackout capabilities</li>
+                            <li>Separate breakout rooms for smaller meetings</li>
+                            <li>Private entrance and reception area</li>
+                            <li>On-site event coordination and technical support</li>
+                        </ul>
+                    </section>
+
+                    <!-- Pricing Details -->
+                    <section class="pricing-details">
+                        <h3>Pricing & Packages</h3>
+                        <div class="pricing-grid">
+                            <div class="pricing-option">
+                                <div class="pricing-header">
+                                    <h4>Hourly Rate</h4>
+                                    <div class="price">$250<span>/hour</span></div>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li>Minimum 4-hour booking</li>
+                                    <li>Basic AV equipment included</li>
+                                    <li>Standard lighting setup</li>
+                                    <li>Event coordinator assistance</li>
+                                </ul>
+                            </div>
+                            <div class="pricing-option featured">
+                                <div class="pricing-header">
+                                    <h4>Half-Day Package</h4>
+                                    <div class="price">$1,800<span>/6 hours</span></div>
+                                    <div class="savings">Save $700</div>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li>6 hours of venue access</li>
+                                    <li>Premium AV package included</li>
+                                    <li>Custom lighting design</li>
+                                    <li>Dedicated event manager</li>
+                                    <li>Setup & breakdown assistance</li>
+                                </ul>
+                            </div>
+                            <div class="pricing-option">
+                                <div class="pricing-header">
+                                    <h4>Full-Day Package</h4>
+                                    <div class="price">$3,200<span>/12 hours</span></div>
+                                    <div class="savings">Save $1,800</div>
+                                </div>
+                                <ul class="pricing-features">
+                                    <li>12 hours of venue access</li>
+                                    <li>Complete AV & lighting package</li>
+                                    <li>Live streaming capabilities</li>
+                                    <li>Full catering kitchen access</li>
+                                    <li>Complimentary valet parking</li>
+                                    <li>Professional photography setup</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="additional-costs">
+                            <h4>Additional Services</h4>
+                            <div class="cost-grid">
+                                <div class="cost-item">
+                                    <span>Security deposit (refundable)</span>
+                                    <span>$500</span>
+                                </div>
+                                <div class="cost-item">
+                                    <span>Cleaning fee</span>
+                                    <span>$150</span>
+                                </div>
+                                <div class="cost-item">
+                                    <span>Additional equipment rental</span>
+                                    <span>$50-200/item</span>
+                                </div>
+                                <div class="cost-item">
+                                    <span>Extended hours (after 11 PM)</span>
+                                    <span>$350/hour</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Restrictions & Requirements -->
+                    <section class="restrictions-requirements">
+                        <h3>Booking Requirements & Restrictions</h3>
+                        <div class="requirements-grid">
+                            <div class="requirement-category">
+                                <h4><i class="fas fa-calendar-check"></i> Booking Requirements</h4>
+                                <ul>
+                                    <li>Minimum 4-hour booking required</li>
+                                    <li>48-hour advance booking minimum</li>
+                                    <li>Valid event insurance required</li>
+                                    <li>Signed venue agreement mandatory</li>
+                                    <li>50% deposit due upon booking confirmation</li>
+                                </ul>
+                            </div>
+                            <div class="requirement-category">
+                                <h4><i class="fas fa-exclamation-triangle"></i> Event Restrictions</h4>
+                                <ul>
+                                    <li>No smoking anywhere in the building</li>
+                                    <li>No open flames or candles permitted</li>
+                                    <li>Music must end by 11:00 PM (weekdays), 12:00 AM (weekends)</li>
+                                    <li>Maximum occupancy: 150 guests</li>
+                                    <li>No confetti, glitter, or permanent decorations</li>
+                                </ul>
+                            </div>
+                            <div class="requirement-category">
+                                <h4><i class="fas fa-shield-alt"></i> Safety & Security</h4>
+                                <ul>
+                                    <li>Security guard required for events over 75 guests</li>
+                                    <li>Emergency exits must remain clear at all times</li>
+                                    <li>Fire safety compliance mandatory</li>
+                                    <li>Valid permits required for alcohol service</li>
+                                    <li>Professional liability insurance minimum $1M</li>
+                                </ul>
+                            </div>
+                            <div class="requirement-category">
+                                <h4><i class="fas fa-clock"></i> Cancellation Policy</h4>
+                                <ul>
+                                    <li>Free cancellation up to 7 days before event</li>
+                                    <li>50% refund for cancellations 3-7 days prior</li>
+                                    <li>25% refund for cancellations 1-3 days prior</li>
+                                    <li>No refund for cancellations within 24 hours</li>
+                                    <li>Weather-related cancellations handled case-by-case</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Amenities -->
+                    <section class="amenities">
+                        <h2>What this place offers</h2>
+                        <div class="amenities-grid">
+                            <div class="amenity">
+                                <i class="fas fa-wifi"></i>
+                                <span>High-speed WiFi</span>
+                            </div>
+                            <div class="amenity">
+                                <i class="fas fa-volume-up"></i>
+                                <span>Professional sound system</span>
+                            </div>
+                            <div class="amenity">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>LED lighting system</span>
+                            </div>
+                            <div class="amenity">
+                                <i class="fas fa-utensils"></i>
+                                <span>Catering kitchen</span>
+                            </div>
+                            <div class="amenity">
+                                <i class="fas fa-parking"></i>
+                                <span>Valet parking</span>
+                            </div>
+                            <div class="amenity">
+                                <i class="fas fa-snowflake"></i>
+                                <span>Climate control</span>
+                            </div>
+                            <div class="amenity">
+                                <i class="fas fa-restroom"></i>
+                                <span>Private restrooms</span>
+                            </div>
+                            <div class="amenity">
+                                <i class="fas fa-couch"></i>
+                                <span>Lounge area</span>
+                            </div>
+                            <div class="amenity">
+                                <i class="fas fa-glass-cheers"></i>
+                                <span>Full bar setup</span>
+                            </div>
+                            <div class="amenity">
+                                <i class="fas fa-camera"></i>
+                                <span>Photo-friendly backdrop</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Reviews Section -->
+                    <section class="reviews">
+                        <h2><i class="fas fa-star"></i> 4.9 · 124 reviews</h2>
+                        <div class="reviews-summary">
+                            <div class="review-category">
+                                <span>Cleanliness</span>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 98%"></div>
+                                </div>
+                                <span>4.9</span>
+                            </div>
+                            <div class="review-category">
+                                <span>Communication</span>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 96%"></div>
+                                </div>
+                                <span>4.8</span>
+                            </div>
+                            <div class="review-category">
+                                <span>Location</span>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 100%"></div>
+                                </div>
+                                <span>5.0</span>
+                            </div>
+                            <div class="review-category">
+                                <span>Value</span>
+                                <div class="rating-bar">
+                                    <div class="rating-fill" style="width: 94%"></div>
+                                </div>
+                                <span>4.7</span>
+                            </div>
+                        </div>
+                        
+                        <div class="reviews-list">
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Reviewer">
+                                    <div>
+                                        <h4>Sarah M.</h4>
+                                        <p>December 2024</p>
+                                    </div>
+                                </div>
+                                <p>"Absolutely stunning venue! Marcus was incredibly helpful throughout the planning process. The space exceeded our expectations and our wedding reception was perfect. The lighting system created such a magical atmosphere, and the sound quality was exceptional. Highly recommend!"</p>
+                            </div>
+                            
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/men/28.jpg" alt="Reviewer">
+                                    <div>
+                                        <h4>David L.</h4>
+                                        <p>November 2024</p>
+                                    </div>
+                                </div>
+                                <p>"Used this space for our company's annual gala. The location is perfect - right in the heart of downtown with easy access for all our guests. The valet parking was a huge plus. Marcus and his team were professional and accommodating. Will definitely book again!"</p>
+                            </div>
+                            
+                            <div class="review">
+                                <div class="review-header">
+                                    <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Reviewer">
+                                    <div>
+                                        <h4>Jennifer K.</h4>
+                                        <p>October 2024</p>
+                                    </div>
+                                </div>
+                                <p>"This venue is a hidden gem! The modern design and city views created the perfect backdrop for our product launch. The catering kitchen made it easy for our preferred caterer to work efficiently. Everything was seamless from start to finish."</p>
+                            </div>
+                        </div>
+                        
+                        <button class="show-all-reviews">Show all 124 reviews</button>
+                    </section>
+
+                    <!-- Location -->
+                    <section class="location">
+                        <h2>Prime Downtown Location</h2>
+                        <div class="location-info">
+                            <h3>Downtown, New York</h3>
+                            <p><strong>123 Business Plaza, Downtown Financial District</strong></p>
+                            <p>Located in the vibrant heart of Manhattan's Financial District, this venue offers unparalleled access to the city's best restaurants, hotels, and transportation hubs. Just minutes from Wall Street, the Brooklyn Bridge, and South Street Seaport.</p>
+                            
+                            <div class="location-details-grid">
+                                <div class="location-category">
+                                    <h4><i class="fas fa-subway"></i> Public Transportation</h4>
+                                    <ul>
+                                        <li>Fulton Street Station - 2 blocks (5-minute walk)</li>
+                                        <li>4/5/6 Express Lines - Direct access</li>
+                                        <li>Multiple bus routes within 1 block</li>
+                                        <li>Citi Bike stations nearby</li>
+                                    </ul>
+                                </div>
+                                <div class="location-category">
+                                    <h4><i class="fas fa-car"></i> Parking & Access</h4>
+                                    <ul>
+                                        <li>Complimentary valet parking (50 spaces)</li>
+                                        <li>Self-parking garage attached (200+ spaces)</li>
+                                        <li>Street parking available</li>
+                                        <li>Loading dock for large deliveries</li>
+                                    </ul>
+                                </div>
+                                <div class="location-category">
+                                    <h4><i class="fas fa-utensils"></i> Nearby Dining</h4>
+                                    <ul>
+                                        <li>The Capital Grille - 1 block</li>
+                                        <li>Starbucks Reserve - Ground floor</li>
+                                        <li>15+ restaurants within 3 blocks</li>
+                                        <li>Stone Street Historic District - 2 blocks</li>
+                                    </ul>
+                                </div>
+                                <div class="location-category">
+                                    <h4><i class="fas fa-bed"></i> Nearby Hotels</h4>
+                                    <ul>
+                                        <li>The Wall Street Hotel - 2 blocks</li>
+                                        <li>Marriott Downtown - 3 blocks</li>
+                                        <li>Club Quarters Wall Street - 1 block</li>
+                                        <li>Multiple accommodation options</li>
+                                    </ul>
+                                </div>
+                                <div class="location-category">
+                                    <h4><i class="fas fa-plane"></i> Airport Access</h4>
+                                    <ul>
+                                        <li>JFK Airport - 45 minutes by car</li>
+                                        <li>LaGuardia Airport - 35 minutes</li>
+                                        <li>Newark Airport - 40 minutes</li>
+                                        <li>Private car services available</li>
+                                    </ul>
+                                </div>
+                                <div class="location-category">
+                                    <h4><i class="fas fa-universal-access"></i> Accessibility</h4>
+                                    <ul>
+                                        <li>Full ADA compliance</li>
+                                        <li>Elevator access to all floors</li>
+                                        <li>Accessible parking spaces</li>
+                                        <li>Wheelchair-accessible restrooms</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="map-placeholder">
+                            <i class="fas fa-map-marked-alt"></i>
+                            <p>Interactive map would be displayed here</p>
+                            <div class="map-actions">
+                                <button class="map-button">
+                                    <i class="fas fa-directions"></i>
+                                    Get Directions
+                                </button>
+                                <button class="map-button">
+                                    <i class="fas fa-share-alt"></i>
+                                    Share Location
+                                </button>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Host Information -->
+                    <section class="host-section">
+                        <div class="host-profile">
+                            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Host Marcus">
+                            <div class="host-details">
+                                <h2>Meet your host, Marcus</h2>
+                                <p>Joined in March 2019</p>
+                                <div class="host-stats">
+                                    <span><i class="fas fa-star"></i> 4.9 rating</span>
+                                    <span><i class="fas fa-comment"></i> 124 reviews</span>
+                                    <span><i class="fas fa-shield-alt"></i> Identity verified</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="host-description">
+                            <p>Marcus is a seasoned event professional with over 15 years of experience in hospitality and venue management. He's passionate about creating memorable experiences and works closely with each client to ensure their vision comes to life.</p>
+                            <p>As a native New Yorker, Marcus knows the city inside and out and can provide recommendations for catering, entertainment, and accommodations to make your event truly special.</p>
+                        </div>
+                        <button class="contact-host">Contact host</button>
+                    </section>
+                </div>
+
+                <!-- Booking Card -->
+                <div class="booking-card">
+                    <div class="booking-header">
+                        <div class="price">
+                            <span class="amount">$250</span>
+                            <span class="period">/ hour</span>
+                        </div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                            <span class="reviews">(124)</span>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-form">
+                        <div class="date-time-inputs">
+                            <div class="input-group">
+                                <label>Event Date</label>
+                                <input type="date" id="event-date">
+                            </div>
+                            <div class="input-group">
+                                <label>Start Time</label>
+                                <input type="time" id="start-time">
+                            </div>
+                            <div class="input-group">
+                                <label>End Time</label>
+                                <input type="time" id="end-time">
+                            </div>
+                            <div class="input-group">
+                                <label>Number of Guests</label>
+                                <select id="guest-count">
+                                    <option value="">Select guests</option>
+                                    <option value="1-25">1-25 guests</option>
+                                    <option value="26-50">26-50 guests</option>
+                                    <option value="51-75">51-75 guests</option>
+                                    <option value="76-100">76-100 guests</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <button class="reserve-button">Check availability</button>
+                        
+                        <div class="booking-note">
+                            <p>You won't be charged yet</p>
+                        </div>
+                        
+                        <div class="price-breakdown">
+                            <div class="price-item">
+                                <span>$250 x 4 hours</span>
+                                <span>$1,000</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Service fee</span>
+                                <span>$150</span>
+                            </div>
+                            <hr>
+                            <div class="price-total">
+                                <span>Total</span>
+                                <span>$1,150</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Safety information</a></li>
+                        <li><a href="#">Cancellation options</a></li>
+                        <li><a href="#">Our COVID-19 Response</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Community</h3>
+                    <ul>
+                        <li><a href="#">Diversity & Belonging</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                        <li><a href="#">Roomance Associates</a></li>
+                        <li><a href="#">Frontline Stays</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Host</h3>
+                    <ul>
+                        <li><a href="#">Host your space</a></li>
+                        <li><a href="#">Host an Online Experience</a></li>
+                        <li><a href="#">Host an Experience</a></li>
+                        <li><a href="#">Responsible hosting</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">New features</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Investors</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="property-page.js"></script>
+    <script src="booking-system.js"></script>
+</body>
+</html>

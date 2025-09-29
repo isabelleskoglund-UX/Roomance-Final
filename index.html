@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roomance - Rent Spaces for Events & Work</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="booking-system.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" crossorigin="anonymous">
+    <script src="logger.js"></script>
+    <script src="image-utils.js"></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <a href="index.html">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 0C8.954 0 0 8.954 0 20C0 31.046 8.954 40 20 40C31.046 40 40 31.046 40 20C40 8.954 31.046 0 20 0ZM20 30C14.477 30 10 25.523 10 20C10 14.477 14.477 10 20 10C25.523 10 30 14.477 30 20C30 25.523 25.523 30 20 30Z" fill="#b03dc2"/>
+                    </svg>
+                    <span>Roomance</span>
+                </a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search for spaces...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="host-link">Become a host</a>
+                <div class="user-menu">
+                    <button class="user-button">
+                        <i class="fas fa-bars"></i>
+                        <i class="fas fa-user-circle"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="#">Sign up</a>
+                        <a href="#">Log in</a>
+                        <hr>
+                        <a href="#">Host your space</a>
+                        <a href="#">Help</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find the perfect space for your next event or workday</h1>
+            <p>Discover unique spaces for parties, meetings, photoshoots, and co-working</p>
+            <div class="search-container">
+                <form id="search-form" action="#" method="get">
+                    <div class="search-box">
+                        <div class="search-item">
+                            <label for="location-input">Location</label>
+                            <input type="text" name="location" id="location-input" placeholder="Where are you going?">
+                        </div>
+                        <div class="search-item">
+                            <label for="date-input">Date</label>
+                            <input type="text" name="date" id="date-input" placeholder="Add dates">
+                        </div>
+                        <div class="search-item">
+                            <label for="guests-input">Guests</label>
+                            <input type="text" name="guests" id="guests-input" placeholder="Add guests">
+                        </div>
+                        <div class="search-item">
+                            <label for="type-select">Type</label>
+                            <select name="space-type" id="type-select">
+                                <option value="all">All spaces</option>
+                                <option value="event">Event spaces</option>
+                                <option value="coworking">Co-working</option>
+                                <option value="studio">Studios</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="search-button" id="search-button">
+                            <i class="fas fa-search"></i>
+                            Search
+                        </button>
+                    </div>
+                </form>
+                <div id="search-results-container" class="search-results-container"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Space Categories -->
+    <section class="categories">
+        <h2>Explore spaces by category</h2>
+        <div class="category-container">
+            <a href="event-spaces.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Event Space">
+                <h3>Event Spaces</h3>
+                <p>Perfect for parties and celebrations</p>
+            </a>
+            <a href="coworking-spaces.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Co-working Space">
+                <h3>Co-working Spaces</h3>
+                <p>Productive environments for professionals</p>
+            </a>
+            <a href="studios.html" class="category-card">
+                <img src="https://images.unsplash.com/photo-1574362848149-11496d93a7c7?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Studio Space">
+                <h3>Studios</h3>
+                <p>Ideal for photoshoots and recordings</p>
+            </a>
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Meeting Room">
+                <h3>Meeting Rooms</h3>
+                <p>Professional settings for business meetings</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Listings -->
+    <section class="featured-listings">
+        <div class="section-header">
+            <h2>Featured spaces</h2>
+            <a href="#" class="view-all">View all</a>
+        </div>
+        <div class="listings-grid">
+            <!-- Listing Card 1 -->
+            <a href="modern-event-space-downtown.html" class="listing-link">
+                <div class="listing-card">
+                    <div class="listing-img-container">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Modern Event Space">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-title">
+                            <h3>Modern Event Space in Downtown</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="reviews">(124)</span>
+                            </div>
+                        </div>
+                        <p class="listing-location">Downtown, New York</p>
+                        <p class="listing-features">Up to 100 guests • Sound system • Catering available</p>
+                        <div class="listing-bottom">
+                            <div class="listing-price">
+                                <span class="price">$250</span> / hour
+                            </div>
+                            <button class="book-btn" onclick="event.preventDefault(); window.location.href='modern-event-space-downtown.html'">Book</button>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Listing Card 2 -->
+            <a href="cozy-coworking-garden.html" class="listing-link">
+                <div class="listing-card">
+                    <div class="listing-img-container">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1520881363902-a0ff4e722963?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Cozy Co-working Space">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-title">
+                            <h3>Cozy Co-working Space with Garden View</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                                <span class="reviews">(89)</span>
+                            </div>
+                        </div>
+                        <p class="listing-location">Brooklyn, New York</p>
+                        <p class="listing-features">Up to 20 people • High-speed WiFi • Coffee included</p>
+                        <div class="listing-bottom">
+                            <div class="listing-price">
+                                <span class="price">$35</span> / person / day
+                            </div>
+                            <button class="book-btn" onclick="event.preventDefault(); window.location.href='cozy-coworking-garden.html'">Book</button>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Listing Card 3 -->
+            <a href="professional-photography-studio.html" class="listing-link">
+                <div class="listing-card">
+                    <div class="listing-img-container">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1604328698692-f76ea9498e76?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Photography Studio">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-title">
+                            <h3>Professional Photography Studio</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                                <span class="reviews">(56)</span>
+                            </div>
+                        </div>
+                        <p class="listing-location">SoHo, New York</p>
+                        <p class="listing-features">1500 sq ft • Lighting equipment • Backdrops</p>
+                        <div class="listing-bottom">
+                            <div class="listing-price">
+                                <span class="price">$120</span> / hour
+                            </div>
+                            <button class="book-btn" onclick="event.preventDefault(); window.location.href='professional-photography-studio.html'">Book</button>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <!-- Listing Card 4 -->
+            <a href="executive-conference-room.html" class="listing-link">
+                <div class="listing-card">
+                    <div class="listing-img-container">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1517502884422-41eaead166d4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Conference Room">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button"><i class="far fa-heart"></i></button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-title">
+                            <h3>Executive Conference Room</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                                <span class="reviews">(42)</span>
+                            </div>
+                        </div>
+                        <p class="listing-location">Midtown, New York</p>
+                        <p class="listing-features">Up to 15 people • Projector • Whiteboard</p>
+                        <div class="listing-bottom">
+                            <div class="listing-price">
+                                <span class="price">$80</span> / hour
+                            </div>
+                            <button class="book-btn" onclick="event.preventDefault(); window.location.href='executive-conference-room.html'">Book</button>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <h2>How Roomance works</h2>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>Find the perfect space</h3>
+                <p>Browse through thousands of spaces for any occasion or work need</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">
+                    <i class="far fa-calendar-check"></i>
+                </div>
+                <h3>Book with confidence</h3>
+                <p>Secure your reservation instantly with our easy booking system</p>
+            </div>
+            <div class="step">
+                <div class="step-icon">
+                    <i class="fas fa-door-open"></i>
+                </div>
+                <h3>Enjoy your space</h3>
+                <p>Access your space hassle-free and make it your own for the duration</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <h2>What our users say</h2>
+        <div class="testimonial-container">
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    <p>"I found the perfect venue for my daughter's sweet sixteen. The booking process was seamless and the space was exactly as described!"</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Sarah J.">
+                    <div>
+                        <h4>Sarah J.</h4>
+                        <p>Event Planner</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    <p>"As a freelancer, finding affordable co-working spaces was always a challenge until I discovered Roomance. Now I have a variety of options wherever I go."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Michael T.">
+                    <div>
+                        <h4>Michael T.</h4>
+                        <p>Graphic Designer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial">
+                <div class="testimonial-content">
+                    <p>"We rented a beautiful studio for our product photoshoot. The natural lighting was perfect and the host was incredibly accommodating."</p>
+                </div>
+                <div class="testimonial-author">
+                    <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emma R.">
+                    <div>
+                        <h4>Emma R.</h4>
+                        <p>Marketing Director</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Become a Host -->
+    <section class="become-host">
+        <div class="host-content">
+            <h2>Share your space, earn extra income</h2>
+            <p>Turn your unused space into a source of revenue. Join thousands of hosts who are earning by sharing their spaces.</p>
+            <button class="host-button">Become a host</button>
+        </div>
+        <div class="host-image">
+            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Host sharing space">
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Roomance</h3>
+                <ul>
+                    <li><a href="#">About us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Policies</a></li>
+                    <li><a href="#">Help</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Discover</h3>
+                <ul>
+                    <li><a href="#">Event spaces</a></li>
+                    <li><a href="#">Co-working spaces</a></li>
+                    <li><a href="#">Studios</a></li>
+                    <li><a href="#">Meeting rooms</a></li>
+                    <li><a href="#">Unique spaces</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Hosting</h3>
+                <ul>
+                    <li><a href="#">Why host</a></li>
+                    <li><a href="#">Responsible hosting</a></li>
+                    <li><a href="#">Host safety</a></li>
+                    <li><a href="#">Success stories</a></li>
+                    <li><a href="#">Resources</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Cancellation options</a></li>
+                    <li><a href="#">Neighborhood support</a></li>
+                    <li><a href="#">Trust & Safety</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Roomance, Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="booking-system.js"></script>
+</body>
+</html>

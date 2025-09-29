@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Spaces - Roomance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="booking-system.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <a href="index.html">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 0C8.954 0 0 8.954 0 20C0 31.046 8.954 40 20 40C31.046 40 40 31.046 40 20C40 8.954 31.046 0 20 0ZM20 30C14.477 30 10 25.523 10 20C10 14.477 14.477 10 20 10C25.523 10 30 14.477 30 20C30 25.523 25.523 30 20 30Z" fill="#b03dc2"/>
+                    </svg>
+                    <span>Roomance</span>
+                </a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search event spaces...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="host-link">Become a host</a>
+                <div class="user-menu">
+                    <button class="user-button">
+                        <i class="fas fa-bars"></i>
+                        <i class="fas fa-user-circle"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="#">Sign up</a>
+                        <a href="#">Log in</a>
+                        <hr>
+                        <a href="#">Host your space</a>
+                        <a href="#">Help</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Category Header -->
+    <section class="category-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Event Spaces</span>
+            </div>
+            <h1>Event Spaces</h1>
+            <p>Perfect venues for parties, celebrations, and special occasions</p>
+            <div class="category-stats">
+                <span>12 spaces available</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-container">
+                <div class="filter-group">
+                    <button class="filter-btn active">
+                        <i class="fas fa-sliders-h"></i>
+                        Filters
+                    </button>
+                    <button class="filter-btn">
+                        <i class="fas fa-dollar-sign"></i>
+                        Price
+                    </button>
+                    <button class="filter-btn">
+                        <i class="fas fa-users"></i>
+                        Capacity
+                    </button>
+                    <button class="filter-btn">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Location
+                    </button>
+                </div>
+                <div class="sort-group">
+                    <select class="sort-select">
+                        <option value="recommended">Recommended</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Highest Rated</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Listings Grid -->
+    <section class="listings-section">
+        <div class="container">
+            <div class="listings-grid">
+                <!-- Event Space 1 -->
+                <div class="listing-card" data-listing-id="event-1" onclick="window.location.href='modern-downtown-loft-landing.html'">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Modern Downtown Loft">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button" onclick="event.stopPropagation()">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="listing-badge">Featured</div>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Modern Downtown Loft</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="reviews">(28)</span>
+                            </div>
+                        </div>
+                        <p class="location">New York, NY</p>
+                        <p class="capacity">Up to 12 guests · 2,000 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">WiFi</span>
+                            <span class="amenity">Sound System</span>
+                            <span class="amenity">Projector</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$150</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="event.stopPropagation(); bookSpace('event-1', 'Modern Downtown Loft')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Space 2 -->
+                <div class="listing-card" data-listing-id="event-2" onclick="window.location.href='rooftop-event-space-landing.html'">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Rooftop Event Space">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button" onclick="event.stopPropagation()">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Rooftop Event Space</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="reviews">(52)</span>
+                            </div>
+                        </div>
+                        <p class="location">Chicago, IL</p>
+                        <p class="capacity">Up to 50 guests · 3,000 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Panoramic Views</span>
+                            <span class="amenity">Built-in Bar</span>
+                            <span class="amenity">Catering</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$200</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="event.stopPropagation(); bookSpace('event-2', 'Rooftop Event Space')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Space 3 -->
+                <div class="listing-card" data-listing-id="event-3">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Elegant Ballroom">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Elegant Ballroom</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                                <span class="reviews">(34)</span>
+                            </div>
+                        </div>
+                        <p class="location">Miami, FL</p>
+                        <p class="capacity">Up to 100 guests · 5,000 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Crystal Chandeliers</span>
+                            <span class="amenity">Dance Floor</span>
+                            <span class="amenity">Full Kitchen</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$350</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('event-3', 'Elegant Ballroom')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Space 4 -->
+                <div class="listing-card" data-listing-id="event-4">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Garden Party Venue">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Garden Party Venue</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                                <span class="reviews">(19)</span>
+                            </div>
+                        </div>
+                        <p class="location">Austin, TX</p>
+                        <p class="capacity">Up to 30 guests · Outdoor space</p>
+                        <div class="amenities">
+                            <span class="amenity">Garden Setting</span>
+                            <span class="amenity">String Lights</span>
+                            <span class="amenity">BBQ Area</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$120</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('event-4', 'Garden Party Venue')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Space 5 -->
+                <div class="listing-card" data-listing-id="event-5">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1464207687429-7505649dae38?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Industrial Event Hall">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Industrial Event Hall</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                                <span class="reviews">(41)</span>
+                            </div>
+                        </div>
+                        <p class="location">Portland, OR</p>
+                        <p class="capacity">Up to 80 guests · 4,000 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Exposed Brick</span>
+                            <span class="amenity">High Ceilings</span>
+                            <span class="amenity">Loading Dock</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$180</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('event-5', 'Industrial Event Hall')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Event Space 6 -->
+                <div class="listing-card" data-listing-id="event-6">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Waterfront Event Space">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Waterfront Event Space</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="reviews">(67)</span>
+                            </div>
+                        </div>
+                        <p class="location">Seattle, WA</p>
+                        <p class="capacity">Up to 60 guests · 2,800 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Water Views</span>
+                            <span class="amenity">Outdoor Deck</span>
+                            <span class="amenity">Valet Parking</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$280</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('event-6', 'Waterfront Event Space')">Book</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Roomance</h3>
+                <p>Find the perfect space for your next event or workday</p>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Safety information</a></li>
+                    <li><a href="#">Cancellation options</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Community</h4>
+                <ul>
+                    <li><a href="#">Roomance.org</a></li>
+                    <li><a href="#">Diversity & Belonging</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Host</h4>
+                <ul>
+                    <li><a href="#">Host your space</a></li>
+                    <li><a href="#">Host an experience</a></li>
+                    <li><a href="#">Responsible hosting</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Roomance, Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="category.js"></script>
+    <script src="booking-system.js"></script>
+</body>
+</html>

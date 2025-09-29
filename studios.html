@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studios - Roomance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="booking-system.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <a href="index.html">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 0C8.954 0 0 8.954 0 20C0 31.046 8.954 40 20 40C31.046 40 40 31.046 40 20C40 8.954 31.046 0 20 0ZM20 30C14.477 30 10 25.523 10 20C10 14.477 14.477 10 20 10C25.523 10 30 14.477 30 20C30 25.523 25.523 30 20 30Z" fill="#b03dc2"/>
+                    </svg>
+                    <span>Roomance</span>
+                </a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search studios...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="host-link">Become a host</a>
+                <div class="user-menu">
+                    <button class="user-button">
+                        <i class="fas fa-bars"></i>
+                        <i class="fas fa-user-circle"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="#">Sign up</a>
+                        <a href="#">Log in</a>
+                        <hr>
+                        <a href="#">Host your space</a>
+                        <a href="#">Help</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Category Header -->
+    <section class="category-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Studios</span>
+            </div>
+            <h1>Studios</h1>
+            <p>Creative spaces for photography, video production, and artistic work</p>
+            <div class="category-stats">
+                <span>6 studios available</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-container">
+                <div class="filter-group">
+                    <button class="filter-btn active">
+                        <i class="fas fa-sliders-h"></i>
+                        Filters
+                    </button>
+                    <button class="filter-btn">
+                        <i class="fas fa-dollar-sign"></i>
+                        Price
+                    </button>
+                    <button class="filter-btn">
+                        <i class="fas fa-camera"></i>
+                        Equipment
+                    </button>
+                    <button class="filter-btn">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Location
+                    </button>
+                </div>
+                <div class="sort-group">
+                    <select class="sort-select">
+                        <option value="recommended">Recommended</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Highest Rated</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Listings Grid -->
+    <section class="listings-section">
+        <div class="container">
+            <div class="listings-grid">
+                <!-- Studio 1 -->
+                <div class="listing-card" data-listing-id="studio-1" onclick="window.location.href='professional-photography-studio-landing.html'">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Photography Studio">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button" onclick="event.stopPropagation()">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="listing-badge">Featured</div>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Professional Photography Studio</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="reviews">(87)</span>
+                            </div>
+                        </div>
+                        <p class="location">Los Angeles, CA</p>
+                        <p class="capacity">Up to 8 guests · 1,200 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Professional Lighting</span>
+                            <span class="amenity">Backdrop System</span>
+                            <span class="amenity">Equipment Rental</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$120</span>
+                                <span class="period">/ hour</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="event.stopPropagation(); bookSpace('studio-1', 'Professional Photography Studio')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Studio 2 -->
+                <div class="listing-card" data-property-id="15">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Video Production Studio">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Video Production Studio</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                                <span class="reviews">(64)</span>
+                            </div>
+                        </div>
+                        <p class="location">Atlanta, GA</p>
+                        <p class="capacity">Up to 12 guests · 2,000 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">4K Cameras</span>
+                            <span class="amenity">Green Screen</span>
+                            <span class="amenity">Audio Equipment</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$200</span>
+                                <span class="period">/ hour</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('studio-2', 'Video Production Studio')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Studio 3 -->
+                <div class="listing-card" data-property-id="16">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Art Studio">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Artist's Creative Studio</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                                <span class="reviews">(35)</span>
+                            </div>
+                        </div>
+                        <p class="location">Brooklyn, NY</p>
+                        <p class="capacity">Up to 6 guests · 800 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Natural Light</span>
+                            <span class="amenity">Art Supplies</span>
+                            <span class="amenity">Easels & Tables</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$75</span>
+                                <span class="period">/ hour</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('studio-3', 'Artist\'s Creative Studio')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Studio 4 -->
+                <div class="listing-card" data-property-id="17">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Music Recording Studio">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Music Recording Studio</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="reviews">(92)</span>
+                            </div>
+                        </div>
+                        <p class="location">Nashville, TN</p>
+                        <p class="capacity">Up to 10 guests · 1,500 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Pro Tools</span>
+                            <span class="amenity">Instruments</span>
+                            <span class="amenity">Sound Engineer</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$150</span>
+                                <span class="period">/ hour</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('studio-4', 'Music Recording Studio')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Studio 5 -->
+                <div class="listing-card" data-property-id="18">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Dance Studio">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Dance & Movement Studio</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                                <span class="reviews">(48)</span>
+                            </div>
+                        </div>
+                        <p class="location">Chicago, IL</p>
+                        <p class="capacity">Up to 20 guests · 1,800 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Mirrored Walls</span>
+                            <span class="amenity">Sound System</span>
+                            <span class="amenity">Sprung Floor</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$85</span>
+                                <span class="period">/ hour</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('studio-5', 'Dance & Movement Studio')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Studio 6 -->
+                <div class="listing-card" data-property-id="19">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Podcast Studio">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Podcast Recording Studio</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                                <span class="reviews">(71)</span>
+                            </div>
+                        </div>
+                        <p class="location">Austin, TX</p>
+                        <p class="capacity">Up to 4 guests · 400 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Professional Mics</span>
+                            <span class="amenity">Acoustic Treatment</span>
+                            <span class="amenity">Live Streaming</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$95</span>
+                                <span class="period">/ hour</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('studio-6', 'Podcast Recording Studio')">Book</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Roomance</h3>
+                <p>Find the perfect space for your next event or workday</p>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Safety information</a></li>
+                    <li><a href="#">Cancellation options</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Community</h4>
+                <ul>
+                    <li><a href="#">Roomance.org</a></li>
+                    <li><a href="#">Diversity & Belonging</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Host</h4>
+                <ul>
+                    <li><a href="#">Host your space</a></li>
+                    <li><a href="#">Host an experience</a></li>
+                    <li><a href="#">Responsible hosting</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Roomance, Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="category.js"></script>
+    <script src="booking-system.js"></script>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Co-working Spaces - Roomance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="booking-system.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <a href="index.html">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 0C8.954 0 0 8.954 0 20C0 31.046 8.954 40 20 40C31.046 40 40 31.046 40 20C40 8.954 31.046 0 20 0ZM20 30C14.477 30 10 25.523 10 20C10 14.477 14.477 10 20 10C25.523 10 30 14.477 30 20C30 25.523 25.523 30 20 30Z" fill="#b03dc2"/>
+                    </svg>
+                    <span>Roomance</span>
+                </a>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Search co-working spaces...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="host-link">Become a host</a>
+                <div class="user-menu">
+                    <button class="user-button">
+                        <i class="fas fa-bars"></i>
+                        <i class="fas fa-user-circle"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <a href="#">Sign up</a>
+                        <a href="#">Log in</a>
+                        <hr>
+                        <a href="#">Host your space</a>
+                        <a href="#">Help</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Category Header -->
+    <section class="category-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Co-working Spaces</span>
+            </div>
+            <h1>Co-working Spaces</h1>
+            <p>Productive environments for professionals and remote workers</p>
+            <div class="category-stats">
+                <span>8 spaces available</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-container">
+                <div class="filter-group">
+                    <button class="filter-btn active">
+                        <i class="fas fa-sliders-h"></i>
+                        Filters
+                    </button>
+                    <button class="filter-btn">
+                        <i class="fas fa-dollar-sign"></i>
+                        Price
+                    </button>
+                    <button class="filter-btn">
+                        <i class="fas fa-users"></i>
+                        Capacity
+                    </button>
+                    <button class="filter-btn">
+                        <i class="fas fa-map-marker-alt"></i>
+                        Location
+                    </button>
+                </div>
+                <div class="sort-group">
+                    <select class="sort-select">
+                        <option value="recommended">Recommended</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Highest Rated</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Listings Grid -->
+    <section class="listings-section">
+        <div class="container">
+            <div class="listings-grid">
+                <!-- Co-working Space 1 -->
+                <div class="listing-card" data-listing-id="coworking-1" onclick="window.location.href='creative-coworking-space-landing.html'" style="cursor: pointer;">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Creative Co-working Space">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button" onclick="event.stopPropagation();">
+                            <i class="far fa-heart"></i>
+                        </button>
+                        <div class="listing-badge">Popular</div>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Creative Co-working Space</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                                <span class="reviews">(42)</span>
+                            </div>
+                        </div>
+                        <p class="location">San Francisco, CA</p>
+                        <p class="capacity">Up to 20 guests · 1,800 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">High-speed WiFi</span>
+                            <span class="amenity">Standing Desks</span>
+                            <span class="amenity">Coffee & Snacks</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$35</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="event.stopPropagation(); bookSpace('coworking-1', 'Creative Co-working Space')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Co-working Space 2 -->
+                <div class="listing-card" data-property-id="9">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Modern Tech Hub">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Modern Tech Hub</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="reviews">(73)</span>
+                            </div>
+                        </div>
+                        <p class="location">Austin, TX</p>
+                        <p class="capacity">Up to 15 guests · 1,200 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">24/7 Access</span>
+                            <span class="amenity">Meeting Rooms</span>
+                            <span class="amenity">Printer & Scanner</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$45</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('coworking-2', 'Modern Tech Hub')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Co-working Space 3 -->
+                <div class="listing-card" data-property-id="10">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Bright Open Office">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Bright Open Office</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                                <span class="reviews">(29)</span>
+                            </div>
+                        </div>
+                        <p class="location">Denver, CO</p>
+                        <p class="capacity">Up to 25 guests · 2,200 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Natural Light</span>
+                            <span class="amenity">Lounge Area</span>
+                            <span class="amenity">Kitchen</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$40</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('coworking-3', 'Bright Open Office')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Co-working Space 4 -->
+                <div class="listing-card" data-property-id="11">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Executive Business Center">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Executive Business Center</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                                <span class="reviews">(56)</span>
+                            </div>
+                        </div>
+                        <p class="location">Boston, MA</p>
+                        <p class="capacity">Up to 12 guests · 1,500 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Private Offices</span>
+                            <span class="amenity">Reception Service</span>
+                            <span class="amenity">Conference Room</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$65</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('coworking-4', 'Executive Business Center')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Co-working Space 5 -->
+                <div class="listing-card" data-property-id="12">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Startup Incubator">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Startup Incubator</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                                <span class="reviews">(38)</span>
+                            </div>
+                        </div>
+                        <p class="location">Seattle, WA</p>
+                        <p class="capacity">Up to 30 guests · 2,500 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Mentorship</span>
+                            <span class="amenity">Networking Events</span>
+                            <span class="amenity">Flexible Terms</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$50</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('coworking-5', 'Startup Incubator')">Book</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Co-working Space 6 -->
+                <div class="listing-card" data-property-id="13">
+                    <div class="listing-image">
+                        <div class="carousel">
+                            <img src="https://images.unsplash.com/photo-1497215842964-222b430dc094?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Creative Studio Space">
+                            <button class="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+                            <button class="carousel-next"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                        <button class="favorite-button">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                    <div class="listing-info">
+                        <div class="listing-header">
+                            <h3>Creative Studio Space</h3>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                                <span class="reviews">(61)</span>
+                            </div>
+                        </div>
+                        <p class="location">Portland, OR</p>
+                        <p class="capacity">Up to 18 guests · 1,600 sq ft</p>
+                        <div class="amenities">
+                            <span class="amenity">Art Supplies</span>
+                            <span class="amenity">Design Tools</span>
+                            <span class="amenity">Inspiration Wall</span>
+                        </div>
+                        <div class="listing-bottom">
+                            <div class="pricing">
+                                <span class="price">$42</span>
+                                <span class="period">/ day</span>
+                            </div>
+                            <button class="book-btn category-book-btn" onclick="bookSpace('coworking-6', 'Creative Studio Space')">Book</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Roomance</h3>
+                <p>Find the perfect space for your next event or workday</p>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Help Center</a></li>
+                    <li><a href="#">Safety information</a></li>
+                    <li><a href="#">Cancellation options</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Community</h4>
+                <ul>
+                    <li><a href="#">Roomance.org</a></li>
+                    <li><a href="#">Diversity & Belonging</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Host</h4>
+                <ul>
+                    <li><a href="#">Host your space</a></li>
+                    <li><a href="#">Host an experience</a></li>
+                    <li><a href="#">Responsible hosting</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Roomance, Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="category.js"></script>
+    <script src="booking-system.js"></script>
+</body>
+</html>
